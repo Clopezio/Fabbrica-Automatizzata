@@ -21,7 +21,7 @@ Prevedere un sistema di controllo qualità che possa scartare i prodotti difetto
 
 TODOLIST EFFETTIVA
 
-## 1. Umut 
+## 1. Umut  🇹🇷🖕🏿
 ### Architettura generale
 - [ ] Analizzare tutti i requisiti del progetto.
 - [ ] Definire la struttura generale del programma.
@@ -76,7 +76,7 @@ TODOLIST EFFETTIVA
 - [ ] Eseguire test di sincronizzazione.
 - [ ] Verificare l'assenza di deadlock e race condition.
 
-## 2. Hu 
+## 2. Hu    🇨🇳🤬
 
 ### Progettazione
 - [ ] Analizzare il funzionamento del buffer.
@@ -121,7 +121,7 @@ TODOLIST EFFETTIVA
 - [ ] Visualizzare quando il produttore deve attendere.
 - [ ] Testare più produttori contemporaneamente.
 
-## 3. Klodian 
+## 3. Klodian   🇽🇰🔥
 
 ### Progettazione
 - [ ] Analizzare il funzionamento del buffer.
@@ -167,7 +167,7 @@ TODOLIST EFFETTIVA
 - [ ] Visualizzare quando il consumatore deve attendere.
 - [ ] Testare più consumatori contemporaneamente.
 
-## 4. Alessio 
+## 4. Alessio   🇮🇹🦧
 
 ### Progettazione
 - [ ] Analizzare la struttura dati `Product`.
@@ -206,7 +206,7 @@ TODOLIST EFFETTIVA
 - [ ] Verificare che nessun prodotto difettoso venga confezionato.
 - [ ] Verificare che il sistema non perda prodotti validi.
 
-## 5. Jason 
+## 5. Jason 🇳🇬🥷🏿
 
 ### Output del programma
 - [ ] Definire un formato uniforme per i messaggi.
